@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usi questo lavoro, citalo così."
+title: "Applicazioni Cloud Native: dall'architettura all'operatività"
+type: generic
+authors:
+  - family-names: Bertozzi
+    given-names: Patrizio
+license: CC-BY-NC-ND-4.0
+date-released: 2026-11-26
+keywords:
+  - cloud native
+  - microservizi
+  - Kubernetes
+  - GitOps
+  - observability
+  - gestione dei secret
+preferred-citation:
+  type: thesis
+  thesis-type: "Tesi di laurea"
+  title: "Applicazioni Cloud Native: dall'architettura all'operatività"
+  authors:
+    - family-names: Bertozzi
+      given-names: Patrizio
+  institution:
+    name: "Alma Mater Studiorum – Università di Bologna"
+    city: Cesena
+    country: IT
+  year: 2026
